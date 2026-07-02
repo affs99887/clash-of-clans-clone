@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash Lite</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x2694;&#xFE0F;</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="ui-layer">
+    <!-- Village HUD: resources, trophies, builders (built by UI.init) -->
+    <div id="hud-top"></div>
+    <!-- Village action buttons: Shop / Army / Attack! (built by UI.init) -->
+    <div id="hud-actions"></div>
+
+    <!-- Panels (hidden by default; UI toggles the 'hidden' class) -->
+    <div id="shop-panel" class="hidden"></div>
+    <div id="train-panel" class="hidden"></div>
+
+    <!-- Selected-building action bar: Info / Upgrade / Move / Collect -->
+    <div id="action-bar" class="hidden"></div>
+
+    <!-- Battle mode UI -->
+    <div id="battle-hud" class="hidden"></div>
+    <div id="battle-tray" class="hidden"></div>
+
+    <!-- Victory / defeat summary overlay -->
+    <div id="result-overlay" class="hidden"></div>
+
+    <!-- Toast messages -->
+    <div id="toasts"></div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/iso.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/buildings.js"></script>
+  <script src="js/economy.js"></script>
+  <script src="js/army.js"></script>
+  <script src="js/combat.js"></script>
+  <script src="js/battle.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
